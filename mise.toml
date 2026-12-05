@@ -35,7 +35,7 @@ gnu-grep = "latest"
 run = "cargo build --release"
 
 [tasks.test]
-run = "cargo test"
+run = "just test"
 
 [tasks.lint]
 run = "bun install --frozen-lockfile && bunx --no-install --bun prettier --check ."
